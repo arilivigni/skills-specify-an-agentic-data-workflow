@@ -24,7 +24,7 @@ GitHub Copilot can read your specification, write a program, and propose its cha
 
 1. In the issue's **Assignees** field, choose **Copilot** then create the issue. It will start work and link a pull request. Wait until it says the work is ready, then open that pull request.
 
-   ![Select Copilot in the issue’s Assignees field](../images/create-issue.png)
+   ![Select Copilot in the issue’s Assignees field](https://github.com/arilivigni/skills-specify-an-agentic-data-workflow/blob/main/.github/images/create-issue.png?raw=true)
 
 <details>
 <summary>Having trouble? 🤷</summary><br/>
